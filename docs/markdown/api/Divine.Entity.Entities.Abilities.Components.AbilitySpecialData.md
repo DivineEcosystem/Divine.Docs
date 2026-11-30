@@ -95,12 +95,12 @@ public bool IsAffectedByAoEIncrease { get; }
 ### <a id="Divine_Entity_Entities_Abilities_Components_AbilitySpecialData_IsAffectedByCurio"></a> IsAffectedByCurio
 
 ```csharp
-public bool IsAffectedByCurio { get; }
+public byte IsAffectedByCurio { get; }
 ```
 
 #### Property Value
 
- [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)
 
 ### <a id="Divine_Entity_Entities_Abilities_Components_AbilitySpecialData_IsDynamicValue"></a> IsDynamicValue
 
