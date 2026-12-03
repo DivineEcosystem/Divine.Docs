@@ -19,5 +19,7 @@ public enum CMsgSource2FramePerfSample.Types.Tag.ValueOneofCase
 
 `None = 0` 
 
+`ValueString = 3` 
+
 `ValueUint16 = 2` 
 

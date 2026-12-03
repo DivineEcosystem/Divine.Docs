@@ -66,6 +66,16 @@ public const int Tag_FieldNumber = 1
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ValueStringFieldNumber"></a> ValueStringFieldNumber
+
+```csharp
+public const int ValueStringFieldNumber = 3
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ValueUint16FieldNumber"></a> ValueUint16FieldNumber
 
 ```csharp
@@ -92,6 +102,16 @@ public static MessageDescriptor Descriptor { get; }
 
 ```csharp
 public bool HasTag_ { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_HasValueString"></a> HasValueString
+
+```csharp
+public bool HasValueString { get; }
 ```
 
 #### Property Value
@@ -138,6 +158,16 @@ public CMsgSource2FramePerfSample.Types.Tag.ValueOneofCase ValueCase { get; }
 
  [CMsgSource2FramePerfSample](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.md).[Types](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.Types.md).[Tag](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.Types.Tag.md).[ValueOneofCase](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.Types.Tag.ValueOneofCase.md)
 
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ValueString"></a> ValueString
+
+```csharp
+public string ValueString { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ValueUint16"></a> ValueUint16
 
 ```csharp
@@ -170,6 +200,12 @@ public void ClearTag_()
 
 ```csharp
 public void ClearValue()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ClearValueString"></a> ClearValueString\(\)
+
+```csharp
+public void ClearValueString()
 ```
 
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Types_Tag_ClearValueUint16"></a> ClearValueUint16\(\)

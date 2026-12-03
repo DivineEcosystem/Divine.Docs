@@ -227,6 +227,26 @@ public enum EDOTAGCMsg
 
 `KEmsgClientToGccustomGamesFriendsPlayedRequest = 8018` 
 
+`KEmsgClientToGcdarkCarnivalDevResetPlayerStats = 9147` 
+
+`KEmsgClientToGcdarkCarnivalDevResetPlayerStatsResponse = 9148` 
+
+`KEmsgClientToGcdarkCarnivalGetPlayerStats = 9143` 
+
+`KEmsgClientToGcdarkCarnivalGetPlayerStatsResponse = 9144` 
+
+`KEmsgClientToGcdarkCarnivalPurchaseBlessingLevel = 9131` 
+
+`KEmsgClientToGcdarkCarnivalPurchaseBlessingLevelResponse = 9132` 
+
+`KEmsgClientToGcdarkCarnivalPurchaseHeroUnlock = 9139` 
+
+`KEmsgClientToGcdarkCarnivalPurchaseHeroUnlockResponse = 9140` 
+
+`KEmsgClientToGcdarkCarnivalSaveActivatedBlessings = 9133` 
+
+`KEmsgClientToGcdarkCarnivalSaveActivatedBlessingsResponse = 9134` 
+
 `KEmsgClientToGcdeclineInviteToGuild = 8665` 
 
 `KEmsgClientToGcdeclineInviteToGuildResponse = 8666` 
@@ -980,6 +1000,10 @@ public enum EDOTAGCMsg
 `KEmsgClientToGcupdateFilteredPlayerNote = 7688` 
 
 `KEmsgClientToGcupdatePartyBeacon = 7669` 
+
+`KEmsgClientToGcupdatePartyEventGameLevel = 9150` 
+
+`KEmsgClientToGcupdatePartyEventGameLevelResponse = 9151` 
 
 `KEmsgClientToGcuploadMatchClip = 8873` 
 
@@ -1889,6 +1913,14 @@ public enum EDOTAGCMsg
 
 `KEmsgServerToGcgetCheerConfigResponse = 8815` 
 
+`KEmsgServerToGcgetDarkCarnivalActiveBlessings = 9137` 
+
+`KEmsgServerToGcgetDarkCarnivalActiveBlessingsResponse = 9138` 
+
+`KEmsgServerToGcgetDarkCarnivalHeroUnlocks = 9141` 
+
+`KEmsgServerToGcgetDarkCarnivalHeroUnlocksResponse = 9142` 
+
 `KEmsgServerToGcgetGuildContracts = 8744` 
 
 `KEmsgServerToGcgetGuildContractsResponse = 8745` 
@@ -1946,6 +1978,8 @@ public enum EDOTAGCMsg
 `KEmsgServerToGcwarningInvalidBotAbilityUsage = 9114` 
 
 `KEmsgServerToGcwarningLowServerFramerate = 9113` 
+
+`KEmsgSignOutAbilityContributionDelta = 9149` 
 
 `KEmsgSignOutBanData = 8783` 
 

@@ -261,8 +261,6 @@ public enum EGCItemMsg
 
 `KEmsgGctoGcstoreProcessSettlementResponse = 2589` 
 
-`KEmsgGctoGcunlockCrate = 2556` 
-
 `KEmsgGctoGcupdateSqlkeyValue = 2518` 
 
 `KEmsgGctoGcupdateSubscriptionItems = 2604` 

@@ -2,9 +2,9 @@
 
 ### Classes
 
- [MenuSelectorValue<T\>](Divine.Menu.Components.MenuSelectorValue\-1.md)
-
  [MenuSelectorValue](Divine.Menu.Components.MenuSelectorValue.md)
+
+ [MenuSelectorValue<T\>](Divine.Menu.Components.MenuSelectorValue\-1.md)
 
  [MenuTogglerAbility](Divine.Menu.Components.MenuTogglerAbility.md)
 
@@ -34,9 +34,9 @@
 
  [MenuTogglerItems](Divine.Menu.Components.MenuTogglerItems.md)
 
- [MenuTogglerValues](Divine.Menu.Components.MenuTogglerValues.md)
-
  [MenuTogglerValues<T\>](Divine.Menu.Components.MenuTogglerValues\-1.md)
+
+ [MenuTogglerValues](Divine.Menu.Components.MenuTogglerValues.md)
 
 ### Enums
 

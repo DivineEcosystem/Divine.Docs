@@ -76,6 +76,16 @@ public const int DesiredTokenRewardsFieldNumber = 3
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_EventGameTokenCountFieldNumber"></a> EventGameTokenCountFieldNumber
+
+```csharp
+public const int EventGameTokenCountFieldNumber = 5
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_FortuneFieldNumber"></a> FortuneFieldNumber
 
 ```csharp
@@ -128,6 +138,16 @@ public RepeatedField<uint> DesiredTokenRewards { get; }
 
  RepeatedField<[uint](https://learn.microsoft.com/dotnet/api/system.uint32)\>
 
+### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_EventGameTokenCount"></a> EventGameTokenCount
+
+```csharp
+public uint EventGameTokenCount { get; set; }
+```
+
+#### Property Value
+
+ [uint](https://learn.microsoft.com/dotnet/api/system.uint32)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_Fortune"></a> Fortune
 
 ```csharp
@@ -142,6 +162,16 @@ public CMsgOverworldFortune Fortune { get; set; }
 
 ```csharp
 public bool HasAccountId { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_HasEventGameTokenCount"></a> HasEventGameTokenCount
+
+```csharp
+public bool HasEventGameTokenCount { get; }
 ```
 
 #### Property Value
@@ -194,6 +224,12 @@ public int CalculateSize()
 
 ```csharp
 public void ClearAccountId()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_ClearEventGameTokenCount"></a> ClearEventGameTokenCount\(\)
+
+```csharp
+public void ClearEventGameTokenCount()
 ```
 
 ### <a id="Divine_Protobufs_Dota2_CMsgSignOutOverworld_Types_Player_ClearOverworldId"></a> ClearOverworldId\(\)

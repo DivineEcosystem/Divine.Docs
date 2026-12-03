@@ -76,10 +76,40 @@ public const int GpuTimeMsFieldNumber = 2
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_LowLatencySleepMsFieldNumber"></a> LowLatencySleepMsFieldNumber
+
+```csharp
+public const int LowLatencySleepMsFieldNumber = 9
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_TagsFieldNumber"></a> TagsFieldNumber
 
 ```csharp
 public const int TagsFieldNumber = 6
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_WaitForPresentMsFieldNumber"></a> WaitForPresentMsFieldNumber
+
+```csharp
+public const int WaitForPresentMsFieldNumber = 8
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_WaitForRenderingMsFieldNumber"></a> WaitForRenderingMsFieldNumber
+
+```csharp
+public const int WaitForRenderingMsFieldNumber = 7
 ```
 
 #### Field Value
@@ -138,6 +168,46 @@ public bool HasGpuTimeMs { get; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_HasLowLatencySleepMs"></a> HasLowLatencySleepMs
+
+```csharp
+public bool HasLowLatencySleepMs { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_HasWaitForPresentMs"></a> HasWaitForPresentMs
+
+```csharp
+public bool HasWaitForPresentMs { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_HasWaitForRenderingMs"></a> HasWaitForRenderingMs
+
+```csharp
+public bool HasWaitForRenderingMs { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_LowLatencySleepMs"></a> LowLatencySleepMs
+
+```csharp
+public float LowLatencySleepMs { get; set; }
+```
+
+#### Property Value
+
+ [float](https://learn.microsoft.com/dotnet/api/system.single)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Parser"></a> Parser
 
 ```csharp
@@ -157,6 +227,26 @@ public RepeatedField<CMsgSource2FramePerfSample.Types.Tag> Tags { get; }
 #### Property Value
 
  RepeatedField<[CMsgSource2FramePerfSample](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.md).[Types](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.Types.md).[Tag](Divine.Protobufs.Dota2.CMsgSource2FramePerfSample.Types.Tag.md)\>
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_WaitForPresentMs"></a> WaitForPresentMs
+
+```csharp
+public float WaitForPresentMs { get; set; }
+```
+
+#### Property Value
+
+ [float](https://learn.microsoft.com/dotnet/api/system.single)
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_WaitForRenderingMs"></a> WaitForRenderingMs
+
+```csharp
+public float WaitForRenderingMs { get; set; }
+```
+
+#### Property Value
+
+ [float](https://learn.microsoft.com/dotnet/api/system.single)
 
 ## Methods
 
@@ -180,6 +270,24 @@ public void ClearFrameTimeMs()
 
 ```csharp
 public void ClearGpuTimeMs()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_ClearLowLatencySleepMs"></a> ClearLowLatencySleepMs\(\)
+
+```csharp
+public void ClearLowLatencySleepMs()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_ClearWaitForPresentMs"></a> ClearWaitForPresentMs\(\)
+
+```csharp
+public void ClearWaitForPresentMs()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_ClearWaitForRenderingMs"></a> ClearWaitForRenderingMs\(\)
+
+```csharp
+public void ClearWaitForRenderingMs()
 ```
 
 ### <a id="Divine_Protobufs_Dota2_CMsgSource2FramePerfSample_Clone"></a> Clone\(\)

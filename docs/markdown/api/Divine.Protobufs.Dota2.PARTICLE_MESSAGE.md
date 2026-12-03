@@ -21,6 +21,8 @@ public enum PARTICLE_MESSAGE
 
 `GameParticleManagerEventAddModellistOverrideElement = 30` 
 
+`GameParticleManagerEventAddTransformedInstance = 43` 
+
 `GameParticleManagerEventCanFreeze = 25` 
 
 `GameParticleManagerEventChangeControlPointAttachment = 13` 

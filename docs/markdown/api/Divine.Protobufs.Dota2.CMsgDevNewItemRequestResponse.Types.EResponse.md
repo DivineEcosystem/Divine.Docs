@@ -21,6 +21,8 @@ public enum CMsgDevNewItemRequestResponse.Types.EResponse
 
 `KEInternalError = 0` 
 
+`KEItemDefExpired = 8` 
+
 `KEItemDefNotAllowed = 7` 
 
 `KENotAllowed = 5` 

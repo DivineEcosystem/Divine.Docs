@@ -116,6 +116,16 @@ public const int ResponseTypeFieldNumber = 8
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_SecondSpeechTargetEntityIndexFieldNumber"></a> SecondSpeechTargetEntityIndexFieldNumber
+
+```csharp
+public const int SecondSpeechTargetEntityIndexFieldNumber = 10
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_SpeechConceptFieldNumber"></a> SpeechConceptFieldNumber
 
 ```csharp
@@ -208,6 +218,16 @@ public bool HasResponseType { get; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
+### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_HasSecondSpeechTargetEntityIndex"></a> HasSecondSpeechTargetEntityIndex
+
+```csharp
+public bool HasSecondSpeechTargetEntityIndex { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
 ### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_HasSpeechConcept"></a> HasSpeechConcept
 
 ```csharp
@@ -288,6 +308,16 @@ public int ResponseType { get; set; }
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_SecondSpeechTargetEntityIndex"></a> SecondSpeechTargetEntityIndex
+
+```csharp
+public int SecondSpeechTargetEntityIndex { get; set; }
+```
+
+#### Property Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_SpeechConcept"></a> SpeechConcept
 
 ```csharp
@@ -348,6 +378,12 @@ public void ClearResponse()
 
 ```csharp
 public void ClearResponseType()
+```
+
+### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_ClearSecondSpeechTargetEntityIndex"></a> ClearSecondSpeechTargetEntityIndex\(\)
+
+```csharp
+public void ClearSecondSpeechTargetEntityIndex()
 ```
 
 ### <a id="Divine_Protobufs_Dota2_CDOTAUserMsg_UnitEvent_Types_Speech_ClearSpeechConcept"></a> ClearSpeechConcept\(\)

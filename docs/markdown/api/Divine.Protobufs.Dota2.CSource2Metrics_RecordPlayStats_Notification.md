@@ -76,6 +76,16 @@ public const int RecordTypesFieldNumber = 1
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_SenderNameInternalOnlyFieldNumber"></a> SenderNameInternalOnlyFieldNumber
+
+```csharp
+public const int SenderNameInternalOnlyFieldNumber = 3
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ## Properties
 
 ### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_Appid"></a> Appid
@@ -108,6 +118,16 @@ public bool HasAppid { get; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
+### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_HasSenderNameInternalOnly"></a> HasSenderNameInternalOnly
+
+```csharp
+public bool HasSenderNameInternalOnly { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
 ### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_Parser"></a> Parser
 
 ```csharp
@@ -128,6 +148,16 @@ public RepeatedField<CMsgSource2PlayStatsPackedRecordList> RecordTypes { get; }
 
  RepeatedField<[CMsgSource2PlayStatsPackedRecordList](Divine.Protobufs.Dota2.CMsgSource2PlayStatsPackedRecordList.md)\>
 
+### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_SenderNameInternalOnly"></a> SenderNameInternalOnly
+
+```csharp
+public string SenderNameInternalOnly { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
 ## Methods
 
 ### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_CalculateSize"></a> CalculateSize\(\)
@@ -144,6 +174,12 @@ public int CalculateSize()
 
 ```csharp
 public void ClearAppid()
+```
+
+### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_ClearSenderNameInternalOnly"></a> ClearSenderNameInternalOnly\(\)
+
+```csharp
+public void ClearSenderNameInternalOnly()
 ```
 
 ### <a id="Divine_Protobufs_Dota2_CSource2Metrics_RecordPlayStats_Notification_Clone"></a> Clone\(\)

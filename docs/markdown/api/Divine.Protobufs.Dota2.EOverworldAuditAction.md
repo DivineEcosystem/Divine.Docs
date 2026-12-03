@@ -57,6 +57,8 @@ public enum EOverworldAuditAction
 
 `KEOverworldAuditActionMatchRewardsHalf = 9` 
 
+`KEOverworldAuditActionMatchRewardsPve = 26` 
+
 `KEOverworldAuditActionRequestFortune = 20` 
 
 `KEOverworldAuditActionSupportGrantTokens = 16` 

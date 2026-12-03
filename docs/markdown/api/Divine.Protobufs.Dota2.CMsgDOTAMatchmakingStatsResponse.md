@@ -56,6 +56,26 @@ public CMsgDOTAMatchmakingStatsResponse(CMsgDOTAMatchmakingStatsResponse other)
 
 ## Fields
 
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ExperimentalEventGamesRemainingFieldNumber"></a> ExperimentalEventGamesRemainingFieldNumber
+
+```csharp
+public const int ExperimentalEventGamesRemainingFieldNumber = 9
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ExperimentalEventMatchmakingEndTimeFieldNumber"></a> ExperimentalEventMatchmakingEndTimeFieldNumber
+
+```csharp
+public const int ExperimentalEventMatchmakingEndTimeFieldNumber = 10
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_LegacySearchingPlayersByGroupSource2FieldNumber"></a> LegacySearchingPlayersByGroupSource2FieldNumber
 
 ```csharp
@@ -97,6 +117,46 @@ public static MessageDescriptor Descriptor { get; }
 #### Property Value
 
  MessageDescriptor
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ExperimentalEventGamesRemaining"></a> ExperimentalEventGamesRemaining
+
+```csharp
+public uint ExperimentalEventGamesRemaining { get; set; }
+```
+
+#### Property Value
+
+ [uint](https://learn.microsoft.com/dotnet/api/system.uint32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ExperimentalEventMatchmakingEndTime"></a> ExperimentalEventMatchmakingEndTime
+
+```csharp
+public uint ExperimentalEventMatchmakingEndTime { get; set; }
+```
+
+#### Property Value
+
+ [uint](https://learn.microsoft.com/dotnet/api/system.uint32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_HasExperimentalEventGamesRemaining"></a> HasExperimentalEventGamesRemaining
+
+```csharp
+public bool HasExperimentalEventGamesRemaining { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_HasExperimentalEventMatchmakingEndTime"></a> HasExperimentalEventMatchmakingEndTime
+
+```csharp
+public bool HasExperimentalEventMatchmakingEndTime { get; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
 ### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_HasMatchgroupsVersion"></a> HasMatchgroupsVersion
 
@@ -159,6 +219,18 @@ public int CalculateSize()
 #### Returns
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ClearExperimentalEventGamesRemaining"></a> ClearExperimentalEventGamesRemaining\(\)
+
+```csharp
+public void ClearExperimentalEventGamesRemaining()
+```
+
+### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ClearExperimentalEventMatchmakingEndTime"></a> ClearExperimentalEventMatchmakingEndTime\(\)
+
+```csharp
+public void ClearExperimentalEventMatchmakingEndTime()
+```
 
 ### <a id="Divine_Protobufs_Dota2_CMsgDOTAMatchmakingStatsResponse_ClearMatchgroupsVersion"></a> ClearMatchgroupsVersion\(\)
 

@@ -77,6 +77,16 @@ public const int AddModellistOverrideElementFieldNumber = 33
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
+### <a id="Divine_Protobufs_Dota2_CUserMsg_ParticleManager_AddTransformedInstanceFieldNumber"></a> AddTransformedInstanceFieldNumber
+
+```csharp
+public const int AddTransformedInstanceFieldNumber = 46
+```
+
+#### Field Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="Divine_Protobufs_Dota2_CUserMsg_ParticleManager_ChangeControlPointAttachmentFieldNumber"></a> ChangeControlPointAttachmentFieldNumber
 
 ```csharp
@@ -518,6 +528,16 @@ public CUserMsg_ParticleManager.Types.AddModellistOverrideElement AddModellistOv
 #### Property Value
 
  [CUserMsg\_ParticleManager](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.md).[Types](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.Types.md).[AddModellistOverrideElement](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.Types.AddModellistOverrideElement.md)
+
+### <a id="Divine_Protobufs_Dota2_CUserMsg_ParticleManager_AddTransformedInstance"></a> AddTransformedInstance
+
+```csharp
+public CUserMsg_ParticleManager.Types.AddTransformedInstance AddTransformedInstance { get; set; }
+```
+
+#### Property Value
+
+ [CUserMsg\_ParticleManager](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.md).[Types](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.Types.md).[AddTransformedInstance](Divine.Protobufs.Dota2.CUserMsg\_ParticleManager.Types.AddTransformedInstance.md)
 
 ### <a id="Divine_Protobufs_Dota2_CUserMsg_ParticleManager_ChangeControlPointAttachment"></a> ChangeControlPointAttachment
 
