@@ -58,6 +58,12 @@ public enum GCRawMessageId
 
 `ClientToGCAcceptPrivateCoachingSessionResponse = 8790` 
 
+`ClientToGCAcknowledgeBattleReport = 7550` 
+
+`ClientToGCAcknowledgeBattleReportResponse = 7551` 
+
+`ClientToGCAcknowledgeReporterUpdates = 8718` 
+
 `ClientToGCAddGuildRole = 8653` 
 
 `ClientToGCAddGuildRoleResponse = 8654` 
@@ -72,11 +78,99 @@ public enum GCRawMessageId
 
 `ClientToGCApplyGemCombiner = 7603` 
 
+`ClientToGCBatchGetPlayerCardRosterRequest = 8823` 
+
+`ClientToGCBatchGetPlayerCardRosterResponse = 8824` 
+
+`ClientToGCBingoClaimRow = 8903` 
+
+`ClientToGCBingoClaimRowResponse = 8904` 
+
+`ClientToGCBingoDevAddTokens = 9003` 
+
+`ClientToGCBingoDevAddTokensResponse = 9004` 
+
+`ClientToGCBingoDevClearInventory = 9005` 
+
+`ClientToGCBingoDevClearInventoryResponse = 9006` 
+
+`ClientToGCBingoDevRerollCard = 8905` 
+
+`ClientToGCBingoDevRerollCardResponse = 8906` 
+
+`ClientToGCBingoGetStatsData = 8907` 
+
+`ClientToGCBingoGetStatsDataResponse = 8908` 
+
+`ClientToGCBingoGetUserData = 8901` 
+
+`ClientToGCBingoGetUserDataResponse = 8902` 
+
+`ClientToGCBingoModifySquare = 9001` 
+
+`ClientToGCBingoModifySquareResponse = 9002` 
+
+`ClientToGCBingoShuffleCard = 8999` 
+
+`ClientToGCBingoShuffleCardResponse = 9000` 
+
 `ClientToGCCancelInviteToGuild = 8667` 
 
 `ClientToGCCancelInviteToGuildResponse = 8668` 
 
 `ClientToGCCancelPartyInvites = 7589` 
+
+`ClientToGCCancelUnfinalizedTransactions = 2617` 
+
+`ClientToGCCancelUnfinalizedTransactionsResponse = 2618` 
+
+`ClientToGCCandyShopDevClearInventory = 8859` 
+
+`ClientToGCCandyShopDevClearInventoryResponse = 8860` 
+
+`ClientToGCCandyShopDevGrantCandy = 8857` 
+
+`ClientToGCCandyShopDevGrantCandyBags = 8863` 
+
+`ClientToGCCandyShopDevGrantCandyBagsResponse = 8864` 
+
+`ClientToGCCandyShopDevGrantCandyResponse = 8858` 
+
+`ClientToGCCandyShopDevGrantRerollCharges = 8867` 
+
+`ClientToGCCandyShopDevGrantRerollChargesResponse = 8868` 
+
+`ClientToGCCandyShopDevResetShop = 8976` 
+
+`ClientToGCCandyShopDevResetShopResponse = 8977` 
+
+`ClientToGCCandyShopDevShuffleExchange = 8865` 
+
+`ClientToGCCandyShopDevShuffleExchangeResponse = 8866` 
+
+`ClientToGCCandyShopDoExchange = 8845` 
+
+`ClientToGCCandyShopDoExchangeResponse = 8846` 
+
+`ClientToGCCandyShopDoVariableExchange = 8847` 
+
+`ClientToGCCandyShopDoVariableExchangeResponse = 8848` 
+
+`ClientToGCCandyShopGetUserData = 8840` 
+
+`ClientToGCCandyShopGetUserDataResponse = 8841` 
+
+`ClientToGCCandyShopOpenBags = 8861` 
+
+`ClientToGCCandyShopOpenBagsResponse = 8862` 
+
+`ClientToGCCandyShopPurchaseReward = 8843` 
+
+`ClientToGCCandyShopPurchaseRewardResponse = 8844` 
+
+`ClientToGCCandyShopRerollRewards = 8849` 
+
+`ClientToGCCandyShopRerollRewardsResponse = 8850` 
 
 `ClientToGCCavernCrawlClaimRoom = 8289` 
 
@@ -110,13 +204,37 @@ public enum GCRawMessageId
 
 `ClientToGCClaimEventActionUsingItemResponse = 8261` 
 
+`ClientToGCClaimGatedEvent = 9043` 
+
+`ClientToGCClaimGatedEventResponse = 9044` 
+
 `ClientToGCClaimLeaderboardRewards = 8757` 
 
 `ClientToGCClaimLeaderboardRewardsResponse = 8758` 
 
+`ClientToGCClaimSwag = 7690` 
+
 `ClientToGCCoachFriend = 8785` 
 
 `ClientToGCCoachFriendResponse = 8786` 
+
+`ClientToGCCollectorsCacheAvailableDataRequest = 8871` 
+
+`ClientToGCConvertEventPoints = 9111` 
+
+`ClientToGCConvertEventPointsResponse = 9112` 
+
+`ClientToGCCraftworksCraftRecipe = 9018` 
+
+`ClientToGCCraftworksCraftRecipeResponse = 9019` 
+
+`ClientToGCCraftworksDevModifyComponents = 9020` 
+
+`ClientToGCCraftworksDevModifyComponentsResponse = 9021` 
+
+`ClientToGCCraftworksGetUserData = 9015` 
+
+`ClientToGCCraftworksGetUserDataResponse = 9016` 
 
 `ClientToGCCreateGuild = 8649` 
 
@@ -136,6 +254,10 @@ public enum GCRawMessageId
 
 `ClientToGCCreateStaticRecipeResponse = 2585` 
 
+`ClientToGCCreateStickerbookPageRequest = 8827` 
+
+`ClientToGCCreateStickerbookPageResponse = 8828` 
+
 `ClientToGCCreateTeamPlayerCardPack = 8810` 
 
 `ClientToGCCreateTeamPlayerCardPackResponse = 8811` 
@@ -144,13 +266,41 @@ public enum GCRawMessageId
 
 `ClientToGCCustomGamesFriendsPlayedRequest = 8018` 
 
+`ClientToGCDarkCarnivalDevResetPlayerStats = 9147` 
+
+`ClientToGCDarkCarnivalDevResetPlayerStatsResponse = 9148` 
+
+`ClientToGCDarkCarnivalGetPlayerStats = 9143` 
+
+`ClientToGCDarkCarnivalGetPlayerStatsResponse = 9144` 
+
+`ClientToGCDarkCarnivalPurchaseBlessingLevel = 9131` 
+
+`ClientToGCDarkCarnivalPurchaseBlessingLevelResponse = 9132` 
+
+`ClientToGCDarkCarnivalPurchaseHeroUnlock = 9139` 
+
+`ClientToGCDarkCarnivalPurchaseHeroUnlockResponse = 9140` 
+
+`ClientToGCDarkCarnivalSaveActivatedBlessings = 9133` 
+
+`ClientToGCDarkCarnivalSaveActivatedBlessingsResponse = 9134` 
+
 `ClientToGCDeclineInviteToGuild = 8665` 
 
 `ClientToGCDeclineInviteToGuildResponse = 8666` 
 
+`ClientToGCDeleteStickerbookPageRequest = 8829` 
+
+`ClientToGCDeleteStickerbookPageResponse = 8830` 
+
 `ClientToGCDOTACreateStaticRecipe = 7604` 
 
 `ClientToGCDOTACreateStaticRecipeResponse = 7605` 
+
+`ClientToGCDotaLabsFeedback = 8985` 
+
+`ClientToGCDotaLabsFeedbackResponse = 8986` 
 
 `ClientToGCEmoticonDataRequest = 7503` 
 
@@ -161,6 +311,56 @@ public enum GCRawMessageId
 `ClientToGCEventGoalsRequest = 8103` 
 
 `ClientToGCEventGoalsResponse = 8104` 
+
+`ClientToGCFantasyCraftingDevModifyTablet = 8895` 
+
+`ClientToGCFantasyCraftingDevModifyTabletResponse = 8896` 
+
+`ClientToGCFantasyCraftingGenerateTablets = 8931` 
+
+`ClientToGCFantasyCraftingGenerateTabletsResponse = 8932` 
+
+`ClientToGCFantasyCraftingGetData = 8890` 
+
+`ClientToGCFantasyCraftingGetDataResponse = 8891` 
+
+`ClientToGCFantasyCraftingPerformOperation = 8892` 
+
+`ClientToGCFantasyCraftingPerformOperationResponse = 8893` 
+
+`ClientToGCFantasyCraftingRerollOptions = 8936` 
+
+`ClientToGCFantasyCraftingRerollOptionsResponse = 8937` 
+
+`ClientToGCFantasyCraftingSelectGlobalPrefix = 9053` 
+
+`ClientToGCFantasyCraftingSelectGlobalPrefixResponse = 9054` 
+
+`ClientToGCFantasyCraftingSelectGlobalSuffix = 9055` 
+
+`ClientToGCFantasyCraftingSelectGlobalSuffixResponse = 9056` 
+
+`ClientToGCFantasyCraftingSelectPlayer = 8929` 
+
+`ClientToGCFantasyCraftingSelectPlayerResponse = 8930` 
+
+`ClientToGCFantasyCraftingSelectTeam = 9051` 
+
+`ClientToGCFantasyCraftingSelectTeamResponse = 9052` 
+
+`ClientToGcFantasyCraftingUpgradeTablets = 8933` 
+
+`ClientToGcFantasyCraftingUpgradeTabletsResponse = 8934` 
+
+`ClientToGCFightingGameAnswerChallenge = 8993` 
+
+`ClientToGCFightingGameAnswerChallengeResponse = 8994` 
+
+`ClientToGCFightingGameCancelChallengeFriend = 8992` 
+
+`ClientToGCFightingGameChallengeFriend = 8990` 
+
+`ClientToGCFightingGameChallengeFriendResponse = 8991` 
 
 `ClientToGCFindTopSourceTVGames = 8009` 
 
@@ -182,6 +382,22 @@ public enum GCRawMessageId
 
 `ClientToGCGetAvailablePrivateCoachingSessionsSummaryResponse = 8801` 
 
+`ClientToGCGetBattleReport = 7536` 
+
+`ClientToGCGetBattleReportAggregateStats = 7541` 
+
+`ClientToGCGetBattleReportAggregateStatsResponse = 7542` 
+
+`ClientToGCGetBattleReportInfo = 7543` 
+
+`ClientToGCGetBattleReportInfoResponse = 7544` 
+
+`ClientToGCGetBattleReportMatchHistory = 7552` 
+
+`ClientToGCGetBattleReportMatchHistoryResponse = 7553` 
+
+`ClientToGCGetBattleReportResponse = 7537` 
+
 `ClientToGCGetCurrentPrivateCoachingSession = 8793` 
 
 `ClientToGCGetCurrentPrivateCoachingSessionResponse = 8794` 
@@ -189,6 +405,14 @@ public enum GCRawMessageId
 `ClientToGCGetDPCFavorites = 8777` 
 
 `ClientToGCGetDPCFavoritesResponse = 8778` 
+
+`ClientToGCGetEventCoupon = 9109` 
+
+`ClientToGCGetEventCouponResponse = 9110` 
+
+`ClientToGCGetEventRanking = 9107` 
+
+`ClientToGCGetEventRankingResponse = 9108` 
 
 `ClientToGCGetFavoriteAllStarPlayerRequest = 8357` 
 
@@ -201,6 +425,14 @@ public enum GCRawMessageId
 `ClientToGCGetGiftPermissions = 8126` 
 
 `ClientToGCGetGiftPermissionsResponse = 8127` 
+
+`ClientToGCGetHeroStickers = 8853` 
+
+`ClientToGCGetHeroStickersResponse = 8854` 
+
+`ClientToGCGetInFlightItemCharges = 2612` 
+
+`ClientToGCGetInFlightItemChargesResponse = 2613` 
 
 `ClientToGCGetLimitedItemPurchaseQuantity = 2609` 
 
@@ -230,6 +462,10 @@ public enum GCRawMessageId
 
 `ClientToGCGetQuestProgressResponse = 8079` 
 
+`ClientToGCGetStickerbookRequest = 8825` 
+
+`ClientToGCGetStickerbookResponse = 8826` 
+
 `ClientToGCGetTicketCodesRequest = 8339` 
 
 `ClientToGCGetTicketCodesResponse = 8340` 
@@ -252,9 +488,23 @@ public enum GCRawMessageId
 
 `ClientToGCHasPlayerVotedForMVPResponse = 8112` 
 
+`ClientToGCInviteToDemoMode = 9115` 
+
 `ClientToGCInviteToGuild = 8663` 
 
 `ClientToGCInviteToGuildResponse = 8664` 
+
+`ClientToGCItemBattlerDevGrantItem = 9105` 
+
+`ClientToGCItemBattlerDevGrantItemResponse = 9106` 
+
+`ClientToGCItemBattlerGameAction = 9102` 
+
+`ClientToGCItemBattlerGameActionResponse = 9103` 
+
+`ClientToGCItemBattlerGetUserData = 9100` 
+
+`ClientToGCItemBattlerGetUserDataResponse = 9101` 
 
 `ClientToGCJoinGuild = 8659` 
 
@@ -294,6 +544,8 @@ public enum GCRawMessageId
 
 `ClientToGCManageFavorites = 7672` 
 
+`ClientToGCMapStatsRequest = 8883` 
+
 `ClientToGCMarkNotificationListRead = 7542` 
 
 `ClientToGCMatchesMinimalRequest = 8063` 
@@ -310,6 +562,54 @@ public enum GCRawMessageId
 
 `ClientToGCModifyGuildRoleResponse = 8656` 
 
+`ClientToGCMonsterHunterClaimCodexReward = 9047` 
+
+`ClientToGCMonsterHunterClaimCodexRewardResponse = 9048` 
+
+`ClientToGCMonsterHunterClaimReward = 9025` 
+
+`ClientToGCMonsterHunterClaimRewardResponse = 9026` 
+
+`ClientToGCMonsterHunterClaimSetReward = 9049` 
+
+`ClientToGCMonsterHunterClaimSetRewardResponse = 9050` 
+
+`ClientToGCMonsterHunterDevClaimInvestigationRewards = 9039` 
+
+`ClientToGCMonsterHunterDevClaimInvestigationRewardsResponse = 9040` 
+
+`ClientToGCMonsterHunterDevClearInventory = 9037` 
+
+`ClientToGCMonsterHunterDevClearInventoryResponse = 9038` 
+
+`ClientToGCMonsterHunterDevGrantMaterials = 9035` 
+
+`ClientToGCMonsterHunterDevGrantMaterialsResponse = 9036` 
+
+`ClientToGCMonsterHunterDevModifyHeroCodex = 9045` 
+
+`ClientToGCMonsterHunterDevModifyHeroCodexResponse = 9046` 
+
+`ClientToGCMonsterHunterDevResetAll = 9033` 
+
+`ClientToGCMonsterHunterDevResetAllResponse = 9034` 
+
+`ClientToGCMonsterHunterGetUserData = 9023` 
+
+`ClientToGCMonsterHunterGetUserDataResponse = 9024` 
+
+`ClientToGCMonsterHunterGiftMaterials = 9029` 
+
+`ClientToGCMonsterHunterGiftMaterialsResponse = 9030` 
+
+`ClientToGCMonsterHunterRequestMaterialsNeededByFriend = 9031` 
+
+`ClientToGCMonsterHunterRequestMaterialsNeededByFriendResponse = 9032` 
+
+`ClientToGCMonsterHunterTradeMaterials = 9027` 
+
+`ClientToGCMonsterHunterTradeMaterialsResponse = 9028` 
+
 `ClientToGCMVPVoteTimeout = 8349` 
 
 `ClientToGCMVPVoteTimeoutResponse = 8350` 
@@ -320,13 +620,125 @@ public enum GCRawMessageId
 
 `ClientToGCNameItemResponse = 1068` 
 
+`ClientToGCNewBloomGift = 8965` 
+
+`ClientToGCNewBloomGiftResponse = 8966` 
+
 `ClientToGCOpenPlayerCardPack = 8168` 
 
 `ClientToGCOpenPlayerCardPackResponse = 8169` 
 
+`ClientToGCOrderStickerbookTeamPageRequest = 8835` 
+
+`ClientToGCOrderStickerbookTeamPageResponse = 8836` 
+
 `ClientToGCOverwatchReplayError = 8781` 
 
+`ClientToGCOverworldClaimEncounterReward = 8948` 
+
+`ClientToGCOverworldClaimEncounterRewardResponse = 8949` 
+
+`ClientToGCOverworldClaimFortunePermanentReward = 9127` 
+
+`ClientToGCOverworldClaimFortunePermanentRewardResponse = 9128` 
+
+`ClientToGCOverworldClaimFortuneReward = 9123` 
+
+`ClientToGCOverworldClaimFortuneRewardResponse = 9124` 
+
+`ClientToGCOverworldClaimFortuneTellerStoryNode = 9129` 
+
+`ClientToGCOverworldClaimFortuneTellerStoryNodeResponse = 9130` 
+
+`ClientToGCOverworldCompletePath = 8946` 
+
+`ClientToGCOverworldCompletePathResponse = 8947` 
+
+`ClientToGCOverworldDevClearFortune = 9121` 
+
+`ClientToGCOverworldDevClearFortuneResponse = 9122` 
+
+`ClientToGCOverworldDevClearInventory = 8958` 
+
+`ClientToGCOverworldDevClearInventoryResponse = 8959` 
+
+`ClientToGCOverworldDevGrantFortuneTellerCoin = 9125` 
+
+`ClientToGCOverworldDevGrantFortuneTellerCoinResponse = 9126` 
+
+`ClientToGCOverworldDevGrantTokens = 8956` 
+
+`ClientToGCOverworldDevGrantTokensResponse = 8957` 
+
+`ClientToGCOverworldDevResetAll = 8950` 
+
+`ClientToGCOverworldDevResetAllResponse = 8951` 
+
+`ClientToGCOverworldDevResetNode = 8952` 
+
+`ClientToGCOverworldDevResetNodeResponse = 8953` 
+
+`ClientToGCOverworldDevResetPath = 8954` 
+
+`ClientToGCOverworldDevResetPathResponse = 8955` 
+
+`ClientToGCOverworldDevSetFortune = 9117` 
+
+`ClientToGCOverworldDevSetFortuneResponse = 9118` 
+
+`ClientToGCOverworldFeedback = 8979` 
+
+`ClientToGCOverworldFeedbackResponse = 8980` 
+
+`ClientToGCOverworldGetDynamicImage = 8988` 
+
+`ClientToGCOverworldGetDynamicImageResponse = 8989` 
+
+`ClientToGCOverworldGetUserData = 8944` 
+
+`ClientToGCOverworldGetUserDataResponse = 8945` 
+
+`ClientToGCOverworldGiftTokens = 8983` 
+
+`ClientToGCOverworldGiftTokensResponse = 8984` 
+
+`ClientToGCOverworldMinigameAction = 9009` 
+
+`ClientToGCOverworldMinigameActionResponse = 9010` 
+
+`ClientToGCOverworldMoveToNode = 8963` 
+
+`ClientToGCOverworldMoveToNodeResponse = 8964` 
+
+`ClientToGCOverworldRequestFortune = 9119` 
+
+`ClientToGCOverworldRequestFortuneResponse = 9120` 
+
+`ClientToGCOverworldRequestTokensNeededByFriend = 9013` 
+
+`ClientToGCOverworldRequestTokensNeededByFriendResponse = 9014` 
+
+`ClientToGCOverworldTradeTokens = 8970` 
+
+`ClientToGCOverworldTradeTokensResponse = 8971` 
+
+`ClientToGCOverworldVisitEncounter = 8981` 
+
+`ClientToGCOverworldVisitEncounterResponse = 8982` 
+
+`ClientToGCPackBundle = 1002` 
+
+`ClientToGCPackBundleResponse = 1003` 
+
 `ClientToGCPingData = 8068` 
+
+`ClientToGCPlaceCollectionStickersRequest = 8833` 
+
+`ClientToGCPlaceCollectionStickersResponse = 8834` 
+
+`ClientToGCPlaceStickersRequest = 8831` 
+
+`ClientToGCPlaceStickersResponse = 8832` 
 
 `ClientToGCPlayerCardSpecificPurchaseRequest = 7627` 
 
@@ -346,9 +758,21 @@ public enum GCRawMessageId
 
 `ClientToGCPublishUserStat = 8140` 
 
+`ClientToGCPurchaseChargeCostItems = 2615` 
+
+`ClientToGCPurchaseChargeCostItemsResponse = 2616` 
+
+`ClientToGCPurchaseFilteredPlayerSlot = 7686` 
+
+`ClientToGCPurchaseLabyrinthBlessings = 7684` 
+
+`ClientToGCPurchaseLabyrinthBlessingsResponse = 7685` 
+
 `ClientToGCQuickStatsRequest = 8238` 
 
 `ClientToGCQuickStatsResponse = 8239` 
+
+`ClientToGCRankRequest = 8879` 
 
 `ClientToGCRecalibrateMMR = 8759` 
 
@@ -359,6 +783,10 @@ public enum GCRawMessageId
 `ClientToGCRecycleHeroRelic = 7619` 
 
 `ClientToGCRecycleHeroRelicResponse = 7620` 
+
+`ClientToGCRecycleMultipleItems = 2619` 
+
+`ClientToGCRecycleMultipleItemsResponse = 2620` 
 
 `ClientToGCRecyclePlayerCard = 8174` 
 
@@ -466,6 +894,10 @@ public enum GCRawMessageId
 
 `ClientToGCRequestPrivateCoachingSessionResponse = 8788` 
 
+`ClientToGCRequestReporterUpdates = 8716` 
+
+`ClientToGCRequestReporterUpdatesResponse = 8717` 
+
 `ClientToGCRequestSlarkGameResult = 8227` 
 
 `ClientToGCRequestSlarkGameResultResponse = 8228` 
@@ -488,6 +920,20 @@ public enum GCRawMessageId
 
 `ClientToGCRespondToCoachFriendRequestResponse = 8805` 
 
+`ClientToGCRoadToTIDevForceQuest = 8935` 
+
+`ClientToGCRoadToTIGetActiveQuest = 8899` 
+
+`ClientToGCRoadToTIGetActiveQuestResponse = 8900` 
+
+`ClientToGCRoadToTIGetQuests = 8897` 
+
+`ClientToGCRoadToTIGetQuestsResponse = 8898` 
+
+`ClientToGCRoadToTIUseItem = 8911` 
+
+`ClientToGCRoadToTIUseItemResponse = 8912` 
+
 `ClientToGCSelectCompendiumInGamePrediction = 8170` 
 
 `ClientToGCSelectCompendiumInGamePredictionResponse = 8171` 
@@ -495,6 +941,8 @@ public enum GCRawMessageId
 `ClientToGCSelectGuildContract = 8694` 
 
 `ClientToGCSelectGuildContractResponse = 8695` 
+
+`ClientToGCSetBannedHeroes = 8969` 
 
 `ClientToGCSetDPCFavoriteState = 8779` 
 
@@ -508,6 +956,10 @@ public enum GCRawMessageId
 
 `ClientToGCSetFavoriteAllStarPlayerResponse = 8355` 
 
+`ClientToGCSetFavoritePage = 8855` 
+
+`ClientToGCSetFavoritePageResponse = 8856` 
+
 `ClientToGCSetGuildInfo = 8651` 
 
 `ClientToGCSetGuildInfoResponse = 8652` 
@@ -519,6 +971,10 @@ public enum GCRawMessageId
 `ClientToGCSetGuildRoleOrder = 8683` 
 
 `ClientToGCSetGuildRoleOrderResponse = 8684` 
+
+`ClientToGCSetHeroSticker = 8851` 
+
+`ClientToGCSetHeroStickerResponse = 8852` 
 
 `ClientToGCSetItemInventoryCategory = 2573` 
 
@@ -543,6 +999,54 @@ public enum GCRawMessageId
 `ClientToGCSetSpectatorLobbyDetails = 8157` 
 
 `ClientToGCSetSpectatorLobbyDetailsResponse = 8158` 
+
+`ClientToGCShowcaseAdminConvict = 8921` 
+
+`ClientToGCShowcaseAdminConvictResponse = 8922` 
+
+`ClientToGCShowcaseAdminExonerate = 8923` 
+
+`ClientToGCShowcaseAdminExonerateResponse = 8924` 
+
+`ClientToGCShowcaseAdminGetReportsRollup = 8917` 
+
+`ClientToGCShowcaseAdminGetReportsRollupList = 8915` 
+
+`ClientToGCShowcaseAdminGetReportsRollupListResponse = 8916` 
+
+`ClientToGCShowcaseAdminGetReportsRollupResponse = 8918` 
+
+`ClientToGCShowcaseAdminGetUserDetails = 8919` 
+
+`ClientToGCShowcaseAdminGetUserDetailsResponse = 8920` 
+
+`ClientToGCShowcaseAdminLockAccount = 8927` 
+
+`ClientToGCShowcaseAdminLockAccountResponse = 8928` 
+
+`ClientToGCShowcaseAdminReset = 8925` 
+
+`ClientToGCShowcaseAdminResetResponse = 8926` 
+
+`ClientToGCShowcaseGetUserData = 8886` 
+
+`ClientToGCShowcaseGetUserDataResponse = 8887` 
+
+`ClientToGCShowcaseModerationApplyModeration = 8942` 
+
+`ClientToGCShowcaseModerationApplyModerationResponse = 8943` 
+
+`ClientToGCShowcaseModerationGetQueue = 8940` 
+
+`ClientToGCShowcaseModerationGetQueueResponse = 8941` 
+
+`ClientToGCShowcaseSetUserData = 8888` 
+
+`ClientToGCShowcaseSetUserDataResponse = 8889` 
+
+`ClientToGCShowcaseSubmitReport = 8913` 
+
+`ClientToGCShowcaseSubmitReportResponse = 8914` 
 
 `ClientToGCSocialFeedPostCommentRequest = 8016` 
 
@@ -575,6 +1079,10 @@ public enum GCRawMessageId
 `ClientToGCSubmitPrivateCoachingSessionRating = 8796` 
 
 `ClientToGCSubmitPrivateCoachingSessionRatingResponse = 8797` 
+
+`ClientToGCSurvivorsTelemetry = 9011` 
+
+`ClientToGCSurvivorsTelemetryResponse = 9012` 
 
 `ClientToGCSuspiciousActivity = 8109` 
 
@@ -632,7 +1140,17 @@ public enum GCRawMessageId
 
 `ClientToGCUnpackBundleResponse = 2567` 
 
+`ClientToGCUpdateComicBookStats = 8975` 
+
+`ClientToGCUpdateFilteredPlayerNote = 7688` 
+
 `ClientToGCUpdatePartyBeacon = 7669` 
+
+`ClientToGCUpdatePartyEventGameLevel = 9150` 
+
+`ClientToGCUpdatePartyEventGameLevelResponse = 9151` 
+
+`ClientToGCUploadMatchClip = 8873` 
 
 `ClientToGCVerifyFavoritePlayers = 7678` 
 
@@ -649,6 +1167,8 @@ public enum GCRawMessageId
 `ClientToGCVoteForMVPResponse = 8114` 
 
 `ClientToGCWageringRequest = 8099` 
+
+`ClientToGCWatchingBroadcast = 8077` 
 
 `ClientToGCWeekendTourneyGetPlayerStats = 8172` 
 
@@ -882,6 +1402,10 @@ public enum GCRawMessageId
 
 `GCCompendiumDataResponse = 7407` 
 
+`GCCompendiumRemoveAllSelections = 9007` 
+
+`GCCompendiumRemoveAllSelectionsResponse = 9008` 
+
 `GCCompendiumSetSelection = 7405` 
 
 `GCCompendiumSetSelectionResponse = 7453` 
@@ -917,6 +1441,8 @@ public enum GCRawMessageId
 `GCCustomizeItemTextureResponse = 1024` 
 
 `GCDelete = 1004` 
+
+`GCDeleteItem = 1040` 
 
 `GCDev_GrantWarKill = 8001` 
 
@@ -1372,6 +1898,10 @@ public enum GCRawMessageId
 
 `GCQuickJoinCustomLobbyResponse = 7471` 
 
+`GCRankedPlayerInfoSubmit = 7454` 
+
+`GCRankedPlayerInfoSubmitResponse = 7455` 
+
 `GCReadyUp = 7070` 
 
 `GCReadyUpStatus = 7170` 
@@ -1554,6 +2084,10 @@ public enum GCRawMessageId
 
 `GCSubmitPlayerReportResponse = 7079` 
 
+`GCSubmitPlayerReportResponseV2 = 7083` 
+
+`GCSubmitPlayerReportV2 = 7082` 
+
 `GCSuggestTeamMatchmaking = 7132` 
 
 `GCSystemMessage = 4001` 
@@ -1602,6 +2136,10 @@ public enum GCRawMessageId
 
 `GCToClientBattlePassRollupResponse = 8192` 
 
+`GCToClientBingoUserDataUpdated = 8909` 
+
+`GCToClientCandyShopUserDataUpdated = 8842` 
+
 `GCToClientCavernCrawlMapPathCompleted = 8288` 
 
 `GCToClientCavernCrawlMapUpdated = 8329` 
@@ -1610,9 +2148,15 @@ public enum GCRawMessageId
 
 `GCToClientClaimEventActionUsingItemCompleted = 8328` 
 
+`GCToClientClaimSwagResponse = 7691` 
+
 `GCToClientCoachTeammateRatingsChanged = 8343` 
 
+`GCToClientCollectorsCacheAvailableDataResponse = 8872` 
+
 `GCToClientCommendNotification = 8267` 
+
+`GCToClientCraftworksUserDataUpdated = 9017` 
 
 `GCToClientCurrencyPricePoints = 2599` 
 
@@ -1623,6 +2167,14 @@ public enum GCRawMessageId
 `GCToClientEmoticonData = 7504` 
 
 `GCToClientEventStatusChanged = 7565` 
+
+`GCToClientFantasyCraftingGetDataUpdated = 8894` 
+
+`GCToClientFightingGameChallenge = 8995` 
+
+`GCToClientFightingGameChallengeCanceled = 8997` 
+
+`GCToClientFightingGameStartMatch = 8996` 
 
 `GCToClientFindTopSourceTVGamesResponse = 8010` 
 
@@ -1642,7 +2194,13 @@ public enum GCRawMessageId
 
 `GCToClientHeroStatueCreateResult = 7548` 
 
+`GCToClientInFlightChargesUpdated = 2614` 
+
+`GCToClientInviteToDemoMode = 9116` 
+
 `GCToClientItemAges = 2591` 
+
+`GCToClientItemBattlerUserDataUpdated = 9104` 
 
 `GCToClientJoinPartyFromBeaconResponse = 7675` 
 
@@ -1654,6 +2212,8 @@ public enum GCRawMessageId
 
 `GCToClientManageFavoritesResponse = 7673` 
 
+`GCToClientMapStatsResponse = 8884` 
+
 `GCToClientMatchGroupsVersion = 8075` 
 
 `GCToClientMatchSignedOut = 8081` 
@@ -1662,9 +2222,13 @@ public enum GCRawMessageId
 
 `GCToClientMergePartyResponseReply = 8033` 
 
+`GCToClientMonsterHunterUserDataUpdated = 9041` 
+
 `GCToClientNotificationsUpdated = 8639` 
 
 `GCToClientOverwatchCasesAvailable = 8772` 
+
+`GCToClientOverworldUserDataUpdated = 8962` 
 
 `GCToClientPartyBeaconUpdate = 7667` 
 
@@ -1698,7 +2262,13 @@ public enum GCRawMessageId
 
 `GCToClientProfileCardUpdated = 7539` 
 
+`GCToClientPurchaseFilteredPlayerSlotResponse = 7687` 
+
 `GCToClientQuestProgressUpdated = 8153` 
+
+`GCToClientRankResponse = 8880` 
+
+`GCToClientRankUpdate = 8881` 
 
 `GCToClientRecordContestVoteResponse = 8314` 
 
@@ -1713,6 +2283,8 @@ public enum GCRawMessageId
 `GCToClientRequestLaneSelectionResponse = 7624` 
 
 `GCToClientRequestMMInfo = 7681` 
+
+`GCToClientRoadToTIQuestDataUpdated = 8910` 
 
 `GCToClientSocialFeedPostCommentResponse = 8017` 
 
@@ -1738,6 +2310,10 @@ public enum GCRawMessageId
 
 `GCToClientUnderDraftGoldUpdated = 8731` 
 
+`GCToClientUpdateFilteredPlayerNoteResponse = 7689` 
+
+`GCToClientUploadMatchClipResponse = 8874` 
+
 `GCToClientVACReminder = 8643` 
 
 `GCToClientVerifyFavoritePlayersResponse = 7679` 
@@ -1749,6 +2325,10 @@ public enum GCRawMessageId
 `GCToGCAddSubscriptionTime = 2600` 
 
 `GCToGCAddUserToPostGameChat = 8110` 
+
+`GCToGCAdjustUserRank = 7238` 
+
+`GCToGCAdjustUserRankResponse = 7239` 
 
 `GCToGCApplyLocalizationDiff = 2550` 
 
@@ -1818,6 +2398,10 @@ public enum GCRawMessageId
 
 `GCToGCEnsureAccountInPartyResponse = 8072` 
 
+`GCToGCEvaluateReportedPlayer = 7322` 
+
+`GCToGCEvaluateReportedPlayerResponse = 7323` 
+
 `GCToGCFantasySetMatchLeague = 7557` 
 
 `GCToGCFlushSteamInventoryCache = 2601` 
@@ -1837,6 +2421,10 @@ public enum GCRawMessageId
 `GCToGCGetAccountSteamChina = 8755` 
 
 `GCToGCGetAccountSteamChinaResponse = 8756` 
+
+`GCToGCGetAllHeroCurrent = 8635` 
+
+`GCToGCGetAllHeroCurrentResponse = 8636` 
 
 `GCToGCGetCompendiumFanfare = 7595` 
 
@@ -2110,11 +2698,15 @@ public enum GCRawMessageId
 
 `GCToServerConsoleCommand = 7418` 
 
+`GCToServerEvaluateToxicChat = 7418` 
+
 `GCToServerGetCheerState = 8818` 
 
 `GCToServerIngameEventData_OraclePA = 7553` 
 
 `GCToServerLobbyHeroBanRates = 8708` 
+
+`GCToServerLobbyHeroRoleStats = 8878` 
 
 `GCToServerMatchDetailsResponse = 8070` 
 
@@ -2188,6 +2780,8 @@ public enum GCRawMessageId
 
 `k_eMsgGCToGCGetAllHeroCurrentResponse = 8636` 
 
+`LobbyAdditionalAccountData = 8869` 
+
 `LobbyBattleCupVictory = 8186` 
 
 `LobbyEventGameData = 8746` 
@@ -2196,15 +2790,31 @@ public enum GCRawMessageId
 
 `LobbyEventPoints = 7572` 
 
+`LobbyFeaturedGamemodeProgress = 8734` 
+
 `LobbyGauntletProgress = 8735` 
+
+`LobbyOverworldFortuneList = 8185` 
 
 `LobbyPlayerPlusSubscriptionData = 8254` 
 
 `LobbyPlaytestDetails = 8203` 
 
+`LobbyRoadToTIMatchQuestData = 8939` 
+
 `MatchMatchmakingStats = 8360` 
 
 `NeutralItemStats = 8648` 
+
+`OverworldEncounterChooseHeroData = 8974` 
+
+`OverworldEncounterPitFighterRewardData = 8987` 
+
+`OverworldEncounterProgressData = 8978` 
+
+`OverworldEncounterTokenQuestData = 8973` 
+
+`OverworldEncounterTokenTreasureData = 8972` 
 
 `PartyReadyCheckAcknowledge = 8264` 
 
@@ -2274,9 +2884,21 @@ public enum GCRawMessageId
 
 `ServerToGCCompendiumInGamePredictionResultsResponse = 8185` 
 
+`ServerToGCEvaluateToxicChat = 7419` 
+
+`ServerToGCEvaluateToxicChatResponse = 7420` 
+
 `ServerToGCGetCheerConfig = 8814` 
 
 `ServerToGCGetCheerConfigResponse = 8815` 
+
+`ServerToGCGetDarkCarnivalActiveBlessings = 9137` 
+
+`ServerToGCGetDarkCarnivalActiveBlessingsResponse = 9138` 
+
+`ServerToGCGetDarkCarnivalHeroUnlocks = 9141` 
+
+`ServerToGCGetDarkCarnivalHeroUnlocksResponse = 9142` 
 
 `ServerToGCGetGuildContracts = 8744` 
 
@@ -2288,9 +2910,15 @@ public enum GCRawMessageId
 
 `ServerToGCGetProfileCardResponse = 7537` 
 
+`ServerToGCGetStickerHeroes = 8837` 
+
+`ServerToGCGetStickerHeroesResponse = 8838` 
+
 `ServerToGCGetSuspicionConfig = 8769` 
 
 `ServerToGCGetSuspicionConfigResponse = 8770` 
+
+`ServerToGCLobbyInitialized = 8870` 
 
 `ServerToGCLockCharmTrading = 8004` 
 
@@ -2303,6 +2931,10 @@ public enum GCRawMessageId
 `ServerToGCMatchPlayerNeutralItemEquipHistory = 8808` 
 
 `ServerToGCMatchStateHistory = 8255` 
+
+`ServerToGCNewBloomGift = 8960` 
+
+`ServerToGCNewBloomGiftResponse = 8961` 
 
 `ServerToGCPlayerChallengeHistory = 8782` 
 
@@ -2338,9 +2970,15 @@ public enum GCRawMessageId
 
 `ServerToGCVictoryPredictions = 7540` 
 
+`ServerToGCWarningInvalidBotAbilityUsage = 9114` 
+
+`ServerToGCWarningLowServerFramerate = 9113` 
+
 `SetTeamFanContentStatus = 8709` 
 
 `SetTeamFanContentStatusResponse = 8710` 
+
+`SignOutAbilityContributionDelta = 9149` 
 
 `SignOutBanData = 8783` 
 
@@ -2354,6 +2992,8 @@ public enum GCRawMessageId
 
 `SignOutConsumableUsage = 8317` 
 
+`SignOutCraftworks = 9022` 
+
 `SignOutDiretideCandy = 8749` 
 
 `SignOutDraftInfo = 7502` 
@@ -2366,13 +3006,23 @@ public enum GCRawMessageId
 
 `SignOutGuildContractProgress = 8711` 
 
+`SignOutMapStats = 8882` 
+
+`SignOutMonsterHunter = 9042` 
+
+`SignOutMuertaMinigame = 8877` 
+
 `SignOutMVPStats = 8712` 
 
 `SignOutOverwatchSuspicion = 8768` 
 
+`SignOutOverworld = 8967` 
+
 `SignOutPerfData = 8776` 
 
 `SignOutReportActivityMarkers = 8748` 
+
+`SignOutReportCommunications = 8822` 
 
 `SignOutTextMuteInfo = 7683` 
 
@@ -2401,6 +3051,8 @@ public enum GCRawMessageId
 `SQLGCToGCGrantBackpackSlots = 2580` 
 
 `SQLGCToGCGrantBadgePoints = 7608` 
+
+`SQLGCToGCRevokeUntrustedGift = 1105` 
 
 `SQLGrantLeagueMatchToTicketHolders = 7592` 
 

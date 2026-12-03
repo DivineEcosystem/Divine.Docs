@@ -3882,6 +3882,8 @@ public enum AbilityId
 
 `special_bonus_hp_regen_4 = 5909` 
 
+`special_bonus_hp_regen_4_5 = 1956` 
+
 `special_bonus_hp_regen_40 = 6022` 
 
 `special_bonus_hp_regen_5 = 5910` 
