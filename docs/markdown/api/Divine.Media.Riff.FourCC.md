@@ -201,13 +201,13 @@ public string ToString(string? format, IFormatProvider? formatProvider)
 `format` [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
 The format descriptor, which can be "G" (empty
-    or <code>null</code> is equivalent to "G"), "I" or any valid standard
-    number format.
+or <code>null</code> is equivalent to "G"), "I" or any valid standard
+number format.
 
 `formatProvider` [IFormatProvider](https://learn.microsoft.com/dotnet/api/system.iformatprovider)?
 
 The format provider for formatting
-    numbers.
+numbers.
 
 #### Returns
 
@@ -227,8 +227,8 @@ Foundation format GUID. It is equivalent to "X08".
  [FormatException](https://learn.microsoft.com/dotnet/api/system.formatexception)
 
 In case of
-    <code class="paramref">format</code> is not "G", "I" or a valid number
-    format.
+<code class="paramref">format</code> is not "G", "I" or a valid number
+format.
 
 ## Operators
 

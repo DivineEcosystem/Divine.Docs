@@ -1755,6 +1755,8 @@ public enum EDOTAGCMsg
 
 `KEmsgGctoGcupdateMatchManagementStats = 7414` 
 
+`KEmsgGctoGcupdateMatchManagementStatsInternal = 7421` 
+
 `KEmsgGctoGcupdatePlayerPennantCounts = 7378` 
 
 `KEmsgGctoGcupdatePlayerPredictions = 7561` 

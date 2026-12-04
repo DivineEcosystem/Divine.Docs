@@ -81,6 +81,8 @@ public enum CMsgDOTAPopup.Types.PopupID
 
 `None = -1` 
 
+`NoServersAvailable = 80` 
+
 `NotLeagueAdmin = 27` 
 
 `PartyFull = 14` 
